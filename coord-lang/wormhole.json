@@ -1,0 +1,62 @@
+{
+  "generated_from": "coord lang/cue/chains.cue (list[].wormhole), venues-registry.cue (wormhole cross_chain.track source), desk.cue (hires.wormhole reads) and chains.cue lane_sets (the Wormhole-keyed lane), by scripts/vendor.mjs; never edit by hand",
+  "message_api": "https://api.wormholescan.io",
+  "routes_protocol": "mayan_swift",
+  "message_protocol": "wormhole_core",
+  "chains": [
+    {
+      "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+      "name": "Solana",
+      "wormhole": 1,
+      "proof_chain": "solana"
+    },
+    {
+      "network": "eip155:43114",
+      "name": "Avalanche C-Chain",
+      "wormhole": 6,
+      "proof_chain": "43114"
+    },
+    {
+      "network": "eip155:42161",
+      "name": "Arbitrum One",
+      "wormhole": 23,
+      "proof_chain": "42161"
+    },
+    {
+      "network": "eip155:100",
+      "name": "Gnosis",
+      "wormhole": 25,
+      "proof_chain": "100"
+    },
+    {
+      "network": "eip155:8453",
+      "name": "Base",
+      "wormhole": 30,
+      "proof_chain": "8453"
+    },
+    {
+      "network": "eip155:130",
+      "name": "Unichain",
+      "wormhole": 44,
+      "proof_chain": "130"
+    },
+    {
+      "network": "eip155:143",
+      "name": "Monad",
+      "wormhole": 48,
+      "proof_chain": "143"
+    },
+    {
+      "network": "eip155:5042",
+      "name": "Arc",
+      "wormhole": 71,
+      "proof_chain": "5042"
+    },
+    {
+      "network": "eip155:4663",
+      "name": "Robinhood Chain",
+      "wormhole": 72,
+      "proof_chain": "4663"
+    }
+  ]
+}

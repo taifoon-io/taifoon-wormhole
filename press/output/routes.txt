@@ -1,0 +1,3 @@
+$ npx -y @taifoon/wormhole routes | tail -1
+→ 73 routes that settle over Wormhole, timed stage by stage: https://coord.taifoon.dev/v1/protocol/mayan_swift/paths
+EXIT 0

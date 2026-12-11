@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "routes",
+   "says": "The busiest routes with each stage's median and 90th percentile, and the public read they come from.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole routes --json",
+     "expect": {
+      "json": [
+       "protocol",
+       "paths",
+       "top[].from",
+       "top[].stages",
+       "read"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

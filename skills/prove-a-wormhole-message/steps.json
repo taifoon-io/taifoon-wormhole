@@ -1,0 +1,41 @@
+{
+ "steps": [
+  {
+   "id": "recent",
+   "says": "A recent Wormhole message, proven: Guardian signatures valid against the on-chain set, its source block under the Taifoon root, and the stage Taifoon's producer lane recorded for it.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole prove --json",
+     "expect": {
+      "json": [
+       "id",
+       "guardians.valid",
+       "guardians.quorum",
+       "source.proof_state",
+       "tracked.read"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "named",
+   "says": "A message you name by its VAA id. It exits 2 when the signatures do not reach the quorum or the source block is not under the root yet.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole prove $VAA --json",
+     "expect": {
+      "exit": [
+       0,
+       2
+      ],
+      "json": [
+       "guardians.ok",
+       "source"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

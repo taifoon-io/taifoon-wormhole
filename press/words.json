@@ -1,0 +1,84 @@
+{
+  "about": "The words the press images print, and the commands the announcement quotes, in one place. press/render.mjs fills the {names} (from the demo's own answer) and lays them out; it holds no sentence of its own. Every command is run as written (this checkout's CLI in place of the published one) and its output saved under press/output/; the ones in commands are drawn, the ones in checks only saved.",
+  "kicker": "[ INTEGRATION · WORMHOLE ]",
+  "title": [
+    "Your AI agent proves a Wormhole",
+    "message and buys reads per call."
+  ],
+  "sub": [
+    "Guardian signatures checked on chain, the source block",
+    "under one root. Each read paid per call from your wallet."
+  ],
+  "center": {
+    "top": "GUARDIANS",
+    "mid": "{valid} / {of}",
+    "bottom": "checked on chain",
+    "foot": "QUORUM {quorum}"
+  },
+  "ring": "{networks} NETWORKS TAIFOON TAKES PAYMENT ON",
+  "footer": {
+    "left": "TAIFOON.IO",
+    "mid": "NO KEY · NO SIGN-UP · NOTHING TO INSTALL",
+    "box": "NPM · @TAIFOON/WORMHOLE"
+  },
+  "terminal": {
+    "title": "taifoon-wormhole",
+    "caption": "TAIFOON × WORMHOLE · OUTPUT OF THE COMMAND ABOVE"
+  },
+  "facts": "npx -y @taifoon/wormhole --json",
+  "commands": {
+    "lines": "npx -y @taifoon/wormhole prove | tail -1",
+    "demo": "npx -y @taifoon/wormhole | grep '→'",
+    "terms": "npx -y @taifoon/wormhole terms | tail -1",
+    "routes": "npx -y @taifoon/wormhole routes | tail -1"
+  },
+  "checks": {
+    "discover": "npx -y @taifoon/wormhole discover | tail -1",
+    "one-read": "npx -y @taifoon/wormhole terms https://coord.taifoon.dev/v1/x402/class/cross_chain.track | tail -1"
+  },
+  "partner": {
+    "kicker": "[ PARTNERSHIP · WORMHOLE ]",
+    "title": [
+      "Taifoon and Wormhole:",
+      "Wormhole reads for AI agents."
+    ],
+    "sub": [
+      "Agents pay per call in USDC from their own wallet,",
+      "and every message they read can be proven."
+    ],
+    "center": {
+      "top": "GUARDIANS",
+      "mid": "{valid} / {of}",
+      "bottom": "checked on chain",
+      "foot": ""
+    },
+    "pillars": [
+      {
+        "label": "READ",
+        "lines": [
+          "Wormhole messages, NTT",
+          "transfers, routes, per call"
+        ]
+      },
+      {
+        "label": "PAY",
+        "lines": [
+          "USDC per call, from",
+          "the agent's own wallet"
+        ]
+      },
+      {
+        "label": "PROVE",
+        "lines": [
+          "signatures checked on chain,",
+          "source block under one root"
+        ]
+      }
+    ],
+    "footer": {
+      "left": "TAIFOON.IO",
+      "mid": "AGENT READS · PER-CALL PAYMENTS · PROVEN MESSAGES",
+      "box": "WORMHOLE.COM"
+    }
+  }
+}

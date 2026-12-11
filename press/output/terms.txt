@@ -1,0 +1,3 @@
+$ npx -y @taifoon/wormhole terms | tail -1
+→ 2 of 4 Wormhole reads take every network Taifoon takes payment on: https://coord.taifoon.dev/.well-known/x402
+EXIT 0
