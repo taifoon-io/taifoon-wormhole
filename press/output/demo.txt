@@ -1,0 +1,5 @@
+$ npx -y @taifoon/wormhole | grep '→'
+→ 4 Wormhole reads, paid per call on 9 networks: https://coord.taifoon.dev/.well-known/x402
+→ 2 of 4 Wormhole reads take every network Taifoon takes payment on: https://coord.taifoon.dev/.well-known/x402
+→ Wormhole message 23/000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80/2341: 13 of 19 Guardians signed (quorum 13), source block proven under the Taifoon root, tracked by Taifoon at Published: https://coord.taifoon.dev/v1/proof/tx/42161/0x253d49f174f587ebd2889cd134eb7bab5de5d61e1420a526b6cd9abec57b37f1
+EXIT 0

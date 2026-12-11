@@ -1,0 +1,3 @@
+$ npx -y @taifoon/wormhole discover | tail -1
+→ 4 Wormhole reads, paid per call on 9 networks: https://coord.taifoon.dev/.well-known/x402
+EXIT 0

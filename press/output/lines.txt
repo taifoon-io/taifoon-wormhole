@@ -1,0 +1,3 @@
+$ npx -y @taifoon/wormhole prove | tail -1
+→ Wormhole message 23/000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80/2339: 13 of 19 Guardians signed (quorum 13), source block proven under the Taifoon root, tracked by Taifoon at Published: https://coord.taifoon.dev/v1/proof/tx/42161/0x6a163d6eb5710d3ae3482ba920d698283fa978dfb58900de537553d6a3dfcc19
+EXIT 0

@@ -1,0 +1,71 @@
+{
+  "name": "@taifoon/wormhole",
+  "version": "0.1.0",
+  "description": "Wormhole reads for AI agents, paid per call over x402 on the network the agent already pays on, and Wormhole messages proven in one npx command: Guardian signatures checked against the Core Contract, the source block proven under the Taifoon root. Holds no key.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./vaa": "./src/vaa.mjs"
+  },
+  "bin": {
+    "taifoon-wormhole": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "coord-lang",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "LIVE=1 node --test test/*.test.mjs",
+    "demo": "node bin/cli.mjs demo",
+    "prepublishOnly": "npm test && node skills/run.mjs --check"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taifoon-io/taifoon-wormhole.git"
+  },
+  "homepage": "https://github.com/taifoon-io/taifoon-wormhole#readme",
+  "bugs": {
+    "url": "https://github.com/taifoon-io/taifoon-wormhole/issues"
+  },
+  "keywords": [
+    "wormhole",
+    "vaa",
+    "guardians",
+    "ntt",
+    "cross-chain",
+    "x402",
+    "x402-payments",
+    "ai-agents",
+    "agent-payments",
+    "usdc",
+    "pay-per-call",
+    "http-402",
+    "merkle-proof",
+    "mcp",
+    "agent-skills",
+    "cli",
+    "npx",
+    "taifoon"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "author": "Taifoon (https://www.taifoon.io)",
+  "devDependencies": {
+    "viem": "2.21.55"
+  }
+}

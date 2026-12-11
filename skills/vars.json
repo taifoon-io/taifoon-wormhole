@@ -1,0 +1,30 @@
+{
+ "VAA": {
+  "says": "a Wormhole VAA id, `<emitter chain>/<emitter, 64 hex>/<sequence>` (a message's `id` on Wormholescan, or `id` from `prove --json`)",
+  "ci": {
+   "from": "node bin/cli.mjs prove --json",
+   "path": "id"
+  }
+ },
+ "READ": {
+  "says": "a Wormhole read's URL, from `discover`",
+  "ci": {
+   "from": "node bin/cli.mjs discover --json",
+   "path": "reads[].resource"
+  }
+ },
+ "NETWORK": {
+  "says": "the EVM network you pay on, as the read's 402 names it (`eip155:<chain id>`)",
+  "ci": {
+   "from": "node bin/cli.mjs discover --json",
+   "path": "networks[].network"
+  }
+ },
+ "PAYER": {
+  "says": "your paying address on that network",
+  "ci": {
+   "from": "node -e \"console.log(JSON.stringify({ a: '0x' + '1'.repeat(40) }))\"",
+   "path": "a"
+  }
+ }
+}

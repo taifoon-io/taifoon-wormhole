@@ -1,0 +1,11 @@
+# Taifoon on Wormhole
+
+> Wormhole reads for AI agents, paid per call over x402 on the network the agent already pays on, and Wormhole messages proven, with one command: `npx -y @taifoon/wormhole <verb>` (discover, terms, routes, prove, plan, pay; `--json` for the answer alone). `prove` checks a VAA's Guardian signatures against the Guardian set the Core Contract holds on chain and proves the source block under the Taifoon root. The payer signs with its own wallet; nothing here holds a key.
+
+- [README](https://github.com/taifoon-io/taifoon-wormhole/blob/master/README.md): what it does, the quickstart, the CLI and the SDK
+- [AGENTS.md](https://github.com/taifoon-io/taifoon-wormhole/blob/master/AGENTS.md): commands and rules for coding agents
+- [Skills](https://github.com/taifoon-io/taifoon-wormhole/blob/master/skills/README.md): find the reads, prove a message, time a route, pay a read
+- [CLI source](https://github.com/taifoon-io/taifoon-wormhole/blob/master/bin/cli.mjs): `npx -y @taifoon/wormhole [discover|terms|routes|prove|plan|pay] [--json]`
+- [SDK source](https://github.com/taifoon-io/taifoon-wormhole/blob/master/src/index.mjs): discover, terms, termsAll, routes, prove, tracked, guardianSet, planExact, pay; [VAA check](https://github.com/taifoon-io/taifoon-wormhole/blob/master/src/vaa.mjs): parseVaa, checkSignatures
+- [MCP server](https://coord.taifoon.dev/mcp): the coordination layer's tools
+- [API](https://coord.taifoon.dev/v1/openapi.json): OpenAPI of the public reads

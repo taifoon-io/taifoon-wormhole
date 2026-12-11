@@ -1,0 +1,52 @@
+{
+ "steps": [
+  {
+   "id": "discover",
+   "says": "The Wormhole reads in Taifoon's discovery document, and the networks Taifoon takes payment on.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole discover --json",
+     "expect": {
+      "json": [
+       "reads[].resource",
+       "networks[].network"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "terms",
+   "says": "Every read's 402: its price, the input it takes, how many networks it offers and which networks it does not offer yet.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole terms --json",
+     "expect": {
+      "json": [
+       "reads[].status",
+       "reads[].input",
+       "reads[].offered",
+       "networks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "says": "One read's full 402: every accepts entry (network, scheme, amount, asset, payee, window) and its input.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole terms $READ --json",
+     "expect": {
+      "json": [
+       "status",
+       "accepts[].network",
+       "input.field"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

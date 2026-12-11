@@ -1,0 +1,205 @@
+$ npx -y @taifoon/wormhole --json
+{
+  "discover": {
+    "reads": [
+      {
+        "resource": "https://coord.taifoon.dev/v1/x402/class/cross_chain.track",
+        "method": "GET",
+        "description": "Wormhole message read by its VAA id: emitter, sequence, Guardian signatures, status and the source and destination transactions. 0.0012 USDC a call.",
+        "price_usd": 0.0012,
+        "networks": [
+          "eip155:8453",
+          "eip155:42161",
+          "eip155:5042",
+          "eip155:4663",
+          "eip155:143",
+          "eip155:43114",
+          "eip155:24101",
+          "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "starknet:SN_MAIN"
+        ]
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_mayan_wormhole_swap/tracker",
+        "method": "POST",
+        "description": "Track a Mayan Wormhole-route swap: one paid read of a Mayan Wormhole-route swap: asked, read on the coord API, proven, settled once on the buyer's network, recorded",
+        "price_usd": 0.002,
+        "networks": [
+          "eip155:8453",
+          "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+        ]
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_wormhole_core/proof",
+        "method": "POST",
+        "description": "Prove a Wormhole VAA: one paid call: the VAA by its id, its stage, the proof of each transition, redeemed or not",
+        "price_usd": 0.002,
+        "networks": [
+          "eip155:8453",
+          "eip155:42161",
+          "eip155:5042",
+          "eip155:4663",
+          "eip155:143",
+          "eip155:43114",
+          "eip155:24101",
+          "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+          "starknet:SN_MAIN"
+        ]
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_wormhole_ntt/diagnosis",
+        "method": "POST",
+        "description": "Why is my NTT transfer stuck: one paid diagnosis of an NTT transfer: asked, read on the coord API, diagnosed as queued, relaying or redeemed, settled once on the buyer's network, recorded",
+        "price_usd": 0.002,
+        "networks": [
+          "eip155:8453",
+          "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp"
+        ]
+      }
+    ],
+    "networks": [
+      {
+        "network": "eip155:8453",
+        "name": "Base"
+      },
+      {
+        "network": "eip155:42161",
+        "name": "Arbitrum One"
+      },
+      {
+        "network": "eip155:5042",
+        "name": "Arc"
+      },
+      {
+        "network": "eip155:4663",
+        "name": "Robinhood Chain"
+      },
+      {
+        "network": "eip155:143",
+        "name": "Monad"
+      },
+      {
+        "network": "eip155:43114",
+        "name": "Avalanche C-Chain"
+      },
+      {
+        "network": "eip155:24101",
+        "name": "Incentiv"
+      },
+      {
+        "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "name": "Solana"
+      },
+      {
+        "network": "starknet:SN_MAIN",
+        "name": "starknet:SN_MAIN"
+      }
+    ]
+  },
+  "terms": {
+    "reads": [
+      {
+        "resource": "https://coord.taifoon.dev/v1/x402/class/cross_chain.track",
+        "method": "GET",
+        "status": 402,
+        "price_usd": 0.0012,
+        "input": "vaa_id",
+        "offered": 10,
+        "missing": []
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_mayan_wormhole_swap/tracker",
+        "method": "POST",
+        "status": 402,
+        "price_usd": 0.002,
+        "input": "source_tx",
+        "offered": 2,
+        "missing": [
+          "eip155:42161",
+          "eip155:5042",
+          "eip155:4663",
+          "eip155:143",
+          "eip155:43114",
+          "eip155:24101",
+          "starknet:SN_MAIN"
+        ]
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_wormhole_core/proof",
+        "method": "POST",
+        "status": 402,
+        "price_usd": 0.002,
+        "input": "vaa_id",
+        "offered": 9,
+        "missing": []
+      },
+      {
+        "resource": "https://coord.taifoon.dev/v1/genie/agent_wormhole_ntt/diagnosis",
+        "method": "POST",
+        "status": 402,
+        "price_usd": 0.002,
+        "input": "vaa_id",
+        "offered": 2,
+        "missing": [
+          "eip155:42161",
+          "eip155:5042",
+          "eip155:4663",
+          "eip155:143",
+          "eip155:43114",
+          "eip155:24101",
+          "starknet:SN_MAIN"
+        ]
+      }
+    ],
+    "networks": 9,
+    "url": "https://coord.taifoon.dev/.well-known/x402"
+  },
+  "prove": {
+    "id": "23/000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80/2341",
+    "emitter_chain": 23,
+    "chain": "Arbitrum One",
+    "emitter": "000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80",
+    "sequence": "2341",
+    "guardians": {
+      "set": 7,
+      "read_from": "0x54a8e5f9c4CbA08F9943965859F6c34eAF03E26c on Avalanche C-Chain",
+      "signatures": 13,
+      "valid": 13,
+      "quorum": 13,
+      "of": 19,
+      "ok": true
+    },
+    "source": {
+      "chain": "42161",
+      "tx": "0x253d49f174f587ebd2889cd134eb7bab5de5d61e1420a526b6cd9abec57b37f1",
+      "ok": true,
+      "proven": true,
+      "proof_state": "proven",
+      "block": 532382531,
+      "verifiable_block": 532440020,
+      "checks": {
+        "receipt_found": true,
+        "tx_succeeded": true,
+        "proof_served": true,
+        "block_hash_matches": true,
+        "within_verifiable_range": true
+      },
+      "read": "https://coord.taifoon.dev/v1/proof/tx/42161/0x253d49f174f587ebd2889cd134eb7bab5de5d61e1420a526b6cd9abec57b37f1"
+    },
+    "tracked": {
+      "latest": "Published",
+      "stages": {
+        "Published": {
+          "chain": 42161,
+          "block": 532382531,
+          "tx": "0x253d49f174f587ebd2889cd134eb7bab5de5d61e1420a526b6cd9abec57b37f1"
+        }
+      },
+      "in_superroot": true,
+      "superroot": "0x7b3b40107885b15c7b9545fcbf6b5aa6d9f08c19e0b64eb71f45c025e0e21458",
+      "read": "https://coord.taifoon.dev/v1/protocol/wormhole_core/order/23:000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80:2341"
+    },
+    "message": "https://api.wormholescan.io/api/v1/operations/23/000000000000000000000000e1718d27c1abdaa009aa8f4d3bef3afce7d81f80/2341"
+  }
+}
+EXIT 0

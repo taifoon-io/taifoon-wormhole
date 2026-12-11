@@ -1,0 +1,46 @@
+{
+ "steps": [
+  {
+   "id": "terms",
+   "says": "The read's 402: price, networks and the input it takes.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole terms $READ --json",
+     "expect": {
+      "json": [
+       "accepts[].network",
+       "input.field"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "says": "The authorization your wallet signs on the network you name. Save it as plan.json and sign `typedData` (viem `signTypedData`). Nothing is signed here.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole plan $NETWORK $PAYER --json",
+     "expect": {
+      "json": [
+       "typedData.domain",
+       "typedData.message",
+       "accept"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "says": "Send the signed payment with the read's input (here a VAA id). The read settles it and answers with the work.",
+   "run": [
+    {
+     "sh": "npx -y @taifoon/wormhole pay $VAA --plan plan.json --signature 0x…"
+    }
+   ],
+   "ci": false,
+   "why": "it spends USDC from a wallet you sign with"
+  }
+ ]
+}

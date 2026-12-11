@@ -1,0 +1,27 @@
+name: test
+on:
+  push:
+    branches: [master]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci
+      - name: offline tests (signatures held to keys of our own, the plan to viem's EIP-712)
+        run: npm test
+      - name: live reads (the reads' 402s, a message's Guardian signatures against the Core Contract, a source block proof, the routes); nothing is signed or sent
+        run: npm run test:live
+      - name: the demo stops at the 402s
+        run: |
+          node bin/cli.mjs demo > demo.out && grep -q '"status": 402' demo.out
+      - name: the vendored rows have their shape
+        run: |
+          curl -fsSL https://github.com/cue-lang/cue/releases/download/v0.11.0/cue_v0.11.0_linux_amd64.tar.gz | tar xz -C "$RUNNER_TEMP" cue
+          "$RUNNER_TEMP/cue" vet -c cue/wormhole.cue coord-lang/wormhole.json
+      - run: npm pack --dry-run

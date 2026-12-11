@@ -1,0 +1,3 @@
+$ npx -y @taifoon/wormhole terms https://coord.taifoon.dev/v1/x402/class/cross_chain.track | tail -1
+→ 0.0012 USD a call, payable on 10 networks: https://coord.taifoon.dev/v1/x402/class/cross_chain.track
+EXIT 0
