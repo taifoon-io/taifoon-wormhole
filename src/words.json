@@ -10,7 +10,7 @@
     "prove [vaa-id]": "a Wormhole message: Guardian signatures checked on chain, source block proven under the Taifoon root, its tracked stage",
     "plan <network> <payer> [read-url]": "the payment your own wallet signs (exact on an EVM network); nothing is signed here",
     "pay [read-url] <value> --plan plan.json --signature 0x…": "send your signed payment (or --payment envelope.json) with the read's input; the work comes back",
-    "mcp": "an MCP server on stdio: Taifoon's chain and settle tools on the Wormhole networks, with this package's skills as prompts (TAIFOON_API_KEY rides as X-API-Key)"
+    "mcp": "an MCP server on stdio: Taifoon's chain tools on the Wormhole networks, with this package's skills as prompts (TAIFOON_API_KEY rides as X-API-Key)"
   },
   "last": {
     "discover": "→ {reads} Wormhole reads, paid per call on {networks} networks: {url}",

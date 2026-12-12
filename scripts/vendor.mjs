@@ -34,8 +34,13 @@ const chains = Object.values(register.list)
   .map((c) => ({ network: c.chain_id, name: c.name, wormhole: c.wormhole, proof_chain: proofChain(c) }))
   .sort((a, b) => a.wormhole - b.wormhole);
 
+// the MCP partner profile of this package (lang/cue/mcp-servers.cue profiles): the path `mcp` serves on stdio
+const profile = J('lang/gen/mcp-servers.json').profiles?.['wormhole'];
+if (!profile?.path) throw new Error('vendor: mcp-servers.json names no wormhole profile');
+
 const doc = {
-  generated_from: 'coord lang/cue/chains.cue (list[].wormhole), venues-registry.cue (wormhole cross_chain.track source), desk.cue (hires.wormhole reads) and chains.cue lane_sets (the Wormhole-keyed lane), by scripts/vendor.mjs; never edit by hand',
+  generated_from: 'coord lang/cue/chains.cue (list[].wormhole), venues-registry.cue (wormhole cross_chain.track source), desk.cue (hires.wormhole reads) and chains.cue lane_sets (the Wormhole-keyed lane), and lang/gen/mcp-servers.json (profiles: the MCP path), by scripts/vendor.mjs; never edit by hand',
+  mcp_path: profile.path,
   message_api: new URL(track.source).origin,
   routes_protocol: routes,
   message_protocol: lane.protocol,

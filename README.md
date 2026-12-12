@@ -88,7 +88,7 @@ flow with viem is [`examples/pay-exact-viem.mjs`](examples/pay-exact-viem.mjs).
 
 ## For agents
 
-- **MCP:** `npx -y @taifoon/wormhole mcp` starts Taifoon's chain and settle tools on the Wormhole networks, with this package's skills as prompts ([`examples/mcp.json`](examples/mcp.json)); the same tools over HTTP: `https://coord.taifoon.dev/mcp/partner/wormhole`.
+- **MCP:** `npx -y @taifoon/wormhole mcp` starts Taifoon's chain tools on the Wormhole networks, with this package's skills as prompts ([`examples/mcp.json`](examples/mcp.json)); the same tools over HTTP: `https://coord.taifoon.dev/mcp/chain/wormhole`.
 - **Skills:** [`skills/`](skills/README.md) has four agent skills: find the reads, prove a message, time a route, pay a read. CI runs
   every step against production every day.
 - **Machine-readable:** [`llms.txt`](llms.txt), and every verb with `--json`.
