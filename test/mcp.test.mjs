@@ -14,7 +14,7 @@ const fake = (seen) => async (url, init) => {
 
 test('the profile is this package\'s partner on coord', () => {
   assert.equal(PARTNER, 'wormhole');
-  assert.equal(serverUrl(), 'https://coord.taifoon.dev/mcp/partner/wormhole');
+  assert.equal(serverUrl(), 'https://coord.taifoon.dev/mcp/chain/wormhole');
 });
 
 test('the skills are the prompts, each with its SKILL.md text', async () => {
