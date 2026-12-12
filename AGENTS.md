@@ -15,6 +15,6 @@ signs with its own wallet.
 - Values: each chain's Wormhole id, the message API and the protocols come only from `coord-lang/wormhole.json`
   (`scripts/vendor.mjs`, checked by `cue vet -c cue/wormhole.cue coord-lang/wormhole.json`). Reads, prices, networks and payees are
   read live. Never type a chain, a network, a token, an address or a price in `src/` or `bin/`.
-- MCP: `https://coord.taifoon.dev/mcp` (`examples/mcp.json`). API: `https://coord.taifoon.dev/v1/openapi.json`.
+- MCP: `node bin/cli.mjs mcp` (`src/mcp.mjs`) serves the partner profile `https://coord.taifoon.dev/mcp/partner/wormhole` on stdio, the skills as prompts (`examples/mcp.json`). API: `https://coord.taifoon.dev/v1/openapi.json`.
 
 Never put a key, a signature or a secret in this repo.
